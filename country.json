@@ -1,0 +1,512 @@
+{
+  "name": "New Zealand",
+  "slug": "new-zealand",
+  "iso2": "NZ",
+  "accent": "#00247D",
+  "capital": "Wellington",
+  "officialName": "New Zealand",
+  "tagline": "Caretaker Beehive desks for Health, Education, IRD and MSD",
+  "population": "About 5.3 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Māori",
+    "New Zealand Sign Language"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "States plainly that Luxon is caretaker Prime Minister after the 2026 election",
+    "Separates the Ministry of Health from Health New Zealand's hospitals",
+    "Uses IRD, MSD, Waka Kotahi and the Department of Internal Affairs by their real names"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "inland-revenue",
+    "social-development",
+    "transport",
+    "primary-industries"
+  ],
+  "nationalFocus": "Caretaker continuity: the same departments and Crown entities, routed by region and territorial authority.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Territorial authority",
+      "Suburb"
+    ],
+    "regions": [
+      {
+        "name": "Auckland",
+        "districts": [
+          {
+            "name": "Auckland Council",
+            "areas": [
+              "Manukau",
+              "Henderson",
+              "Waitematā",
+              "Albert-Eden"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wellington",
+        "districts": [
+          {
+            "name": "Wellington City",
+            "areas": [
+              "Te Aro",
+              "Newtown"
+            ]
+          },
+          {
+            "name": "Lower Hutt",
+            "areas": [
+              "Naenae",
+              "Petone"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Canterbury",
+        "districts": [
+          {
+            "name": "Christchurch City",
+            "areas": [
+              "Riccarton",
+              "Linwood"
+            ]
+          },
+          {
+            "name": "Selwyn",
+            "areas": [
+              "Rolleston",
+              "Lincoln"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Otago",
+        "districts": [
+          {
+            "name": "Dunedin City",
+            "areas": [
+              "South Dunedin",
+              "North East Valley"
+            ]
+          },
+          {
+            "name": "Queenstown-Lakes",
+            "areas": [
+              "Queenstown",
+              "Wānaka"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. Cabinet is responsible to the House of Representatives, and the Governor-General represents the King.",
+  "executive": "King Charles III is head of state and Dame Cindy Kiro is Governor-General. Christopher Luxon, leader of the National Party, is caretaker Prime Minister while a government is formed after the 2026 election. The public-service departments remain in place. Checked 2 December 2026.",
+  "repoDescription": "New Zealand citizen desk for the caretaker Luxon ministry and the public service, including Inland Revenue, the Ministry of Social Development, Health New Zealand, and Waka Kotahi.",
+  "sources": [
+    "https://www.govt.nz/",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_New_Zealand"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "Manatū Hauora, the Ministry of Health, sets the health rules. Health New Zealand runs the public hospitals residents actually visit.",
+      "services": [
+        {
+          "name": "Health New Zealand hospital transfer",
+          "description": "Ask for a public hospital record to move between Health New Zealand districts."
+        },
+        {
+          "name": "Community Services Card entitlement",
+          "description": "Check whether a Community Services Card is the right health concession for a household."
+        },
+        {
+          "name": "Immunisation register extract",
+          "description": "Request an extract of immunisations recorded against an NHI number."
+        }
+      ],
+      "commonIssues": [
+        "Record still held in the previous district",
+        "Card refused because MSD income details are stale",
+        "Extract missing a vaccination given overseas"
+      ],
+      "documentTips": [
+        "Take the NHI number and a photo identity document.",
+        "MSD and Health use different counters, so update the income record first."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Transfer a Health New Zealand hospital record",
+          "steps": [
+            {
+              "title": "Quote the NHI",
+              "body": "A name search is not how the hospital finds the file."
+            },
+            {
+              "title": "Update MSD first",
+              "body": "The card follows the income record the Ministry of Social Development holds."
+            },
+            {
+              "title": "Bring the NHI and identity",
+              "body": "The register will not print a full history on a verbal request."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education handles school enrolment schemes, early learning regulation and student supports that are not IRD's student-loan ledger.",
+      "services": [
+        {
+          "name": "In-zone school enrolment",
+          "description": "Apply to a state school under its enrolment scheme using the address in the school zone."
+        },
+        {
+          "name": "Early learning licence question",
+          "description": "Ask whether an early learning service holds a current licence from the ministry."
+        },
+        {
+          "name": "Learning-support referral",
+          "description": "Ask a school to refer a child for ministry learning support."
+        }
+      ],
+      "commonIssues": [
+        "School says the address is out of zone",
+        "Service named on a brochure is not on the register",
+        "Referral stuck because the school did not sign it"
+      ],
+      "documentTips": [
+        "A tenancy agreement or rates notice must show the in-zone address.",
+        "Quote the service name and the suburb."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol in a zoned state school",
+          "steps": [
+            {
+              "title": "Prove the address",
+              "body": "A letter from a relative is not the proof the enrolment scheme asks for."
+            },
+            {
+              "title": "Search the register",
+              "body": "Do not pay a bond to a service that is not licensed."
+            },
+            {
+              "title": "Start at the school",
+              "body": "The ministry does not take a first request that bypasses the school."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "inland-revenue",
+      "name": "Inland Revenue",
+      "icon": "Receipt",
+      "description": "Inland Revenue assesses income tax, GST, Working for Families and KiwiSaver contributions, through myIR.",
+      "services": [
+        {
+          "name": "Working for Families check",
+          "description": "Check a Working for Families entitlement against the children IRD has on the file."
+        },
+        {
+          "name": "GST registration",
+          "description": "Register a business for GST once the turnover rule is met."
+        },
+        {
+          "name": "KiwiSaver contribution query",
+          "description": "Ask why an employer KiwiSaver contribution is missing from myIR."
+        }
+      ],
+      "commonIssues": [
+        "Payment stopped after a child left the household",
+        "GST number requested before the NZBN details match",
+        "Contribution posted to a previous IRD number"
+      ],
+      "documentTips": [
+        "Each child needs an IRD number linked to the caregiver.",
+        "The NZBN and the myIR name must be the same entity."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check Working for Families",
+          "steps": [
+            {
+              "title": "Update the children",
+              "body": "IRD will not guess a household from a bank account name."
+            },
+            {
+              "title": "Match the NZBN",
+              "body": "A trading name alone is not the registered person."
+            },
+            {
+              "title": "Use one IRD number",
+              "body": "Two numbers for the same person split the contributions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-development",
+      "name": "Ministry of Social Development",
+      "icon": "HandHeart",
+      "description": "The Ministry of Social Development pays main benefits and handles emergency assistance, separate from Inland Revenue's tax credits.",
+      "services": [
+        {
+          "name": "Main-benefit application",
+          "description": "Apply for a main benefit and book the appointment MSD requires."
+        },
+        {
+          "name": "Emergency housing enquiry",
+          "description": "Ask MSD about emergency housing when a household has nowhere to stay that night."
+        },
+        {
+          "name": "Superannuation start",
+          "description": "Ask when New Zealand Superannuation can be applied for through MSD."
+        }
+      ],
+      "commonIssues": [
+        "Appointment offered in the wrong region",
+        "Request sent without a local address history",
+        "Application rejected because the birth date differs from the passport"
+      ],
+      "documentTips": [
+        "Take photo identity and proof of the accommodation costs.",
+        "Be ready to name the last address and the territorial authority."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a main benefit",
+          "steps": [
+            {
+              "title": "Book the service centre",
+              "body": "A myMSD message does not replace the appointment if the letter asks for one."
+            },
+            {
+              "title": "Say which night",
+              "body": "Emergency help is assessed for the immediate need, not a future month."
+            },
+            {
+              "title": "Apply before the birthday window",
+              "body": "MSD publishes the window; a late file does not backdate itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport",
+      "icon": "Car",
+      "description": "The Ministry of Transport sets transport policy. Waka Kotahi NZ Transport Agency holds driver licences and vehicle registration.",
+      "services": [
+        {
+          "name": "Driver licence renewal",
+          "description": "Renew a driver licence with Waka Kotahi."
+        },
+        {
+          "name": "Licence-label renewal",
+          "description": "Renew the vehicle licence label after ownership is already in the keeper's name."
+        },
+        {
+          "name": "Road-toll or infringement query",
+          "description": "Ask Waka Kotahi or the issuing authority about a toll or infringement notice."
+        }
+      ],
+      "commonIssues": [
+        "Medical certificate older than the class of licence allows",
+        "Label still in a previous owner's name",
+        "Notice paid without the notice number"
+      ],
+      "documentTips": [
+        "The agent will tell you if a medical certificate is required for that class.",
+        "The change of ownership has to be completed before the new keeper renews."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a driver licence",
+          "steps": [
+            {
+              "title": "Book an agent in the territorial authority",
+              "body": "A rural resident can use the nearest agent, but the licence record is national."
+            },
+            {
+              "title": "Complete the ownership change",
+              "body": "Paying the label fee does not transfer the name."
+            },
+            {
+              "title": "Keep the notice number",
+              "body": "A bank reference that does not include it will not clear the notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "primary-industries",
+      "name": "Ministry for Primary Industries",
+      "icon": "Fish",
+      "description": "The Ministry for Primary Industries covers biosecurity, fisheries, food safety and primary-sector exports.",
+      "services": [
+        {
+          "name": "Food-business registration",
+          "description": "Register a food business under the Food Act with the council or MPI as the rules require."
+        },
+        {
+          "name": "Biosecurity declaration question",
+          "description": "Ask what a traveller or importer must declare under biosecurity rules."
+        },
+        {
+          "name": "Fisheries catch-report help",
+          "description": "Ask how a commercial fishing return is filed."
+        }
+      ],
+      "commonIssues": [
+        "Registration sent to MPI when the council is the registration authority",
+        "Declared item still seized because the permit was for a different product",
+        "Return rejected for the wrong vessel number"
+      ],
+      "documentTips": [
+        "Check which authority registers that type of business before you pay.",
+        "The permit name must match the product."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a food business",
+          "steps": [
+            {
+              "title": "Confirm the authority",
+              "body": "A template letter to the wrong body is not a registration."
+            },
+            {
+              "title": "Read the permit",
+              "body": "A general email is not an import permit."
+            },
+            {
+              "title": "Quote the vessel",
+              "body": "A harbour name is not the vessel identifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Department of Internal Affairs",
+      "icon": "Landmark",
+      "description": "The Department of Internal Affairs holds passports, births, deaths and marriages, and citizenship services.",
+      "services": [
+        {
+          "name": "Passport booklet replacement",
+          "description": "Renew a New Zealand passport booklet with the Department of Internal Affairs."
+        },
+        {
+          "name": "Birth certificate order",
+          "description": "Order a birth certificate from the births register."
+        },
+        {
+          "name": "Citizenship application status",
+          "description": "Ask about a citizenship application already lodged."
+        }
+      ],
+      "commonIssues": [
+        "Photo rejected for the published specification",
+        "Certificate still shows a name that was later changed",
+        "Status request missing the application number"
+      ],
+      "documentTips": [
+        "The referee and the identity documents must match the application name.",
+        "Say whether you need the original record or a certificate that notes the change."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a New Zealand passport",
+          "steps": [
+            {
+              "title": "Use the current passport name",
+              "body": "A different name needs the change-of-name evidence first."
+            },
+            {
+              "title": "Say which version",
+              "body": "The wrong version is the most common reason for a second fee."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "DIA will not search a busy queue on a first name alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mbie",
+      "name": "Ministry of Business, Innovation and Employment",
+      "icon": "Briefcase",
+      "description": "MBIE covers companies, immigration instructions for work visas, tenancy services and employment standards.",
+      "services": [
+        {
+          "name": "Company registration",
+          "description": "Register a company on the Companies Register MBIE operates."
+        },
+        {
+          "name": "Tenancy bond lodgement",
+          "description": "Lodge a residential tenancy bond with Tenancy Services."
+        },
+        {
+          "name": "Employment-standards question",
+          "description": "Ask whether a job arrangement meets the minimum employment rules MBIE enforces."
+        }
+      ],
+      "commonIssues": [
+        "Name reservation expired before incorporation",
+        "Bond lodged by the tenant when the landlord was the party required",
+        "Question sent with no employment agreement"
+      ],
+      "documentTips": [
+        "Directors need their own identity details and addresses.",
+        "Use the tenancy address and both parties' names."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a company",
+          "steps": [
+            {
+              "title": "Reserve the name first",
+              "body": "Incorporation cannot use a name that was never reserved."
+            },
+            {
+              "title": "Match the tenancy agreement",
+              "body": "A bond that does not match the agreement is held up."
+            },
+            {
+              "title": "Describe the actual hours",
+              "body": "A job title alone is not enough to assess the entitlement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
